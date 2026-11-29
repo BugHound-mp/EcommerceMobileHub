@@ -1,10 +1,12 @@
 package pageObjects;
 
 
-
 import java.time.Duration;
 
+import org.openqa.selenium.WebElement;
 import org.openqa.selenium.support.PageFactory;
+import org.openqa.selenium.support.ui.ExpectedConditions;
+import org.openqa.selenium.support.ui.WebDriverWait;
 
 import io.appium.java_client.AppiumBy;
 import io.appium.java_client.android.AndroidDriver;
@@ -14,53 +16,64 @@ import io.appium.java_client.pagefactory.AppiumFieldDecorator;
 
 public class BasePage {
 
-	// constructor
-	AndroidDriver driver;
-	// This is the constructor for the BasePage class.
-	// It takes a AndroidDriver object as an argument, which is used to interact
-	// with
-	// the browser.
+    // Android Driver
+    protected AndroidDriver driver;
 
-	public BasePage(AndroidDriver driver) {
-		this.driver = driver; // The passed driver is assigned to the instance variable driver. This allows
-		// the class and its subclasses to use it for browser interactions.
-		PageFactory.initElements(new AppiumFieldDecorator(driver, Duration.ofSeconds(10)), this);
+    // Explicit Wait
+    protected WebDriverWait wait;
 
-		// PageFactory.initElements(driver, this);
-		// The above line initializes the web elements defined in the class using
-		// Selenium's
-		// PageFactory.
-		// PageFactory.initElements() tells Selenium to scan the current class (this)
-		// for any @FindBy annotations
-		// and connect them to actual elements on the page using the provided driver.
-	}
+    // Constructor
+    public BasePage(AndroidDriver driver) {
 
-	// locators
+        this.driver = driver;
 
-	// action methods
+        this.wait = new WebDriverWait(driver, Duration.ofSeconds(15));
 
-	// Generic scroll to text method
-	public void scrollToText(String text) {
-		driver.findElement(AppiumBy.androidUIAutomator(
-				"new UiScrollable(new UiSelector().scrollable(true))" + ".scrollTextIntoView(\"" + text + "\")"));
-	}
+        PageFactory.initElements(
+                new AppiumFieldDecorator(driver, Duration.ofSeconds(10)), this);
+    }
 
-	// Generic Scroll and click
+    // Generic scroll to text method
+    public void scrollToText(String text) {
 
-	public void scrollToTextAndClick(String text) {
-		driver.findElement(AppiumBy.androidUIAutomator(
-				"new UiScrollable(new UiSelector().scrollable(true))" + ".scrollTextIntoView(\"" + text + "\")"));
+        String scrollCommand =
+                "new UiScrollable(new UiSelector().scrollable(true).instance(0))"
+                + ".setAsVerticalList()"
+                + ".scrollIntoView(new UiSelector().text(\"" + text + "\"))";
 
-		driver.findElement(AppiumBy.androidUIAutomator("new UiSelector().text(\"" + text + "\")")).click();
-	}
+        WebElement element = wait.until(
+                ExpectedConditions.presenceOfElementLocated(
+                        AppiumBy.androidUIAutomator(scrollCommand)));
 
-	// Press Android back button
-	public void pressBack() {
-		driver.pressKey(new KeyEvent(AndroidKey.BACK));
-	}
+        System.out.println("Element found: " + text);
+    }
 
-	// Switch context (NATIVE_APP / WEBVIEW)
-	public void switchContext(String context) {
-		driver.context(context);
-	}
+    // Generic scroll and click method
+    public void scrollToTextAndClick(String text) {
+
+        String scrollCommand =
+                "new UiScrollable(new UiSelector().scrollable(true).instance(0))"
+                + ".setAsVerticalList()"
+                + ".scrollIntoView(new UiSelector().text(\"" + text + "\"))";
+
+        WebElement element = wait.until(
+                ExpectedConditions.elementToBeClickable(
+                        AppiumBy.androidUIAutomator(scrollCommand)));
+
+        element.click();
+
+        System.out.println("Successfully clicked: " + text);
+    }
+
+    // Press Android back button
+    public void pressBack() {
+
+        driver.pressKey(new KeyEvent(AndroidKey.BACK));
+    }
+
+    // Switch context (NATIVE_APP / WEBVIEW)
+    public void switchContext(String context) {
+
+        driver.context(context);
+    }
 }

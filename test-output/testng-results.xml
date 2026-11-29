@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<testng-results ignored="0" total="6" passed="6" failed="0" skipped="0">
+<testng-results ignored="0" total="12" passed="11" failed="1" skipped="0">
   <reporter-output>
   </reporter-output>
-  <suite started-at="2026-11-23T20:13:49 EST" name="EcommerceMobileHub" finished-at="2026-11-23T20:16:03 EST" duration-ms="134507">
+  <suite started-at="2026-11-24T22:14:35 EST" name="EcommerceMobileHub" finished-at="2026-11-24T22:17:16 EST" duration-ms="160422">
     <groups>
       <group name="regression">
         <method signature="AddToCart.AddToCartTest()[pri:0, instance:testCases.AddToCart@79079097]" name="AddToCartTest" class="testCases.AddToCart"/>
@@ -11,16 +11,25 @@
         <method signature="ShopSelectingUnitedStates.ShopSelectingUnitedStatesTest()[pri:0, instance:testCases.ShopSelectingUnitedStates@3c9754d8]" name="ShopSelectingUnitedStatesTest" class="testCases.ShopSelectingUnitedStates"/>
         <method signature="TermsAndConditions.TermsAndConditionsTest()[pri:0, instance:testCases.TermsAndConditions@4b2bac3f]" name="TermsAndConditionsTest" class="testCases.TermsAndConditions"/>
         <method signature="ValidateToastMessage.ValidateToastMessageTest()[pri:0, instance:testCases.ValidateToastMessage@4d1c00d0]" name="ValidateToastMessageTest" class="testCases.ValidateToastMessage"/>
+        <method signature="AddToCart.AddToCartTest()[pri:0, instance:testCases.AddToCart@1e66f1f5]" name="AddToCartTest" class="testCases.AddToCart"/>
+        <method signature="LaunchApp.LaunchAppTest()[pri:0, instance:testCases.LaunchApp@3c3d9b6b]" name="LaunchAppTest" class="testCases.LaunchApp"/>
+        <method signature="LetsShop.LetsShopTest()[pri:0, instance:testCases.LetsShop@5fbe4146]" name="LetsShopTest" class="testCases.LetsShop"/>
+        <method signature="ShopSelectingUnitedStates.ShopSelectingUnitedStatesTest()[pri:0, instance:testCases.ShopSelectingUnitedStates@79d8407f]" name="ShopSelectingUnitedStatesTest" class="testCases.ShopSelectingUnitedStates"/>
+        <method signature="TermsAndConditions.TermsAndConditionsTest()[pri:0, instance:testCases.TermsAndConditions@7530ad9c]" name="TermsAndConditionsTest" class="testCases.TermsAndConditions"/>
+        <method signature="ValidateToastMessage.ValidateToastMessageTest()[pri:0, instance:testCases.ValidateToastMessage@4e50c791]" name="ValidateToastMessageTest" class="testCases.ValidateToastMessage"/>
       </group> <!-- regression -->
       <group name="smoke">
         <method signature="LaunchApp.LaunchAppTest()[pri:0, instance:testCases.LaunchApp@682b2fa]" name="LaunchAppTest" class="testCases.LaunchApp"/>
         <method signature="LetsShop.LetsShopTest()[pri:0, instance:testCases.LetsShop@3bf7ca37]" name="LetsShopTest" class="testCases.LetsShop"/>
         <method signature="ShopSelectingUnitedStates.ShopSelectingUnitedStatesTest()[pri:0, instance:testCases.ShopSelectingUnitedStates@3c9754d8]" name="ShopSelectingUnitedStatesTest" class="testCases.ShopSelectingUnitedStates"/>
+        <method signature="LaunchApp.LaunchAppTest()[pri:0, instance:testCases.LaunchApp@3c3d9b6b]" name="LaunchAppTest" class="testCases.LaunchApp"/>
+        <method signature="LetsShop.LetsShopTest()[pri:0, instance:testCases.LetsShop@5fbe4146]" name="LetsShopTest" class="testCases.LetsShop"/>
+        <method signature="ShopSelectingUnitedStates.ShopSelectingUnitedStatesTest()[pri:0, instance:testCases.ShopSelectingUnitedStates@79d8407f]" name="ShopSelectingUnitedStatesTest" class="testCases.ShopSelectingUnitedStates"/>
       </group> <!-- smoke -->
     </groups>
-    <test started-at="2026-11-23T20:13:49 EST" name="Launch App Test" finished-at="2026-11-23T20:16:03 EST" duration-ms="134507">
+    <test started-at="2026-11-24T22:14:35 EST" name="Emulator 1 - Smoke and Regression" finished-at="2026-11-24T22:17:11 EST" duration-ms="155604">
       <class name="testCases.ShopSelectingUnitedStates">
-        <test-method is-config="true" signature="ConfigureAppium(java.lang.String,java.lang.String)[pri:0, instance:testCases.ShopSelectingUnitedStates@3c9754d8]" started-at="2026-11-23T20:13:56 EST" name="ConfigureAppium" finished-at="2026-11-23T20:14:00 EST" duration-ms="3625" status="PASS">
+        <test-method is-config="true" signature="ConfigureAppium(java.lang.String,java.lang.String)[pri:0, instance:testCases.ShopSelectingUnitedStates@3c9754d8]" started-at="2026-11-24T22:14:45 EST" name="ConfigureAppium" finished-at="2026-11-24T22:14:50 EST" duration-ms="5889" status="PASS">
           <params>
             <param index="0">
               <value>
@@ -36,13 +45,13 @@
           <reporter-output>
           </reporter-output>
         </test-method> <!-- ConfigureAppium -->
-        <test-method signature="ShopSelectingUnitedStatesTest()[pri:0, instance:testCases.ShopSelectingUnitedStates@3c9754d8]" started-at="2026-11-23T20:14:00 EST" name="ShopSelectingUnitedStatesTest" finished-at="2026-11-23T20:15:10 EST" duration-ms="69429" status="PASS">
+        <test-method signature="ShopSelectingUnitedStatesTest()[pri:0, instance:testCases.ShopSelectingUnitedStates@3c9754d8]" started-at="2026-11-24T22:14:50 EST" name="ShopSelectingUnitedStatesTest" finished-at="2026-11-24T22:16:01 EST" duration-ms="70997" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- ShopSelectingUnitedStatesTest -->
       </class> <!-- testCases.ShopSelectingUnitedStates -->
       <class name="testCases.TermsAndConditions">
-        <test-method is-config="true" signature="ConfigureAppium(java.lang.String,java.lang.String)[pri:0, instance:testCases.TermsAndConditions@4b2bac3f]" started-at="2026-11-23T20:15:45 EST" name="ConfigureAppium" finished-at="2026-11-23T20:15:49 EST" duration-ms="3753" status="PASS">
+        <test-method is-config="true" signature="ConfigureAppium(java.lang.String,java.lang.String)[pri:0, instance:testCases.TermsAndConditions@4b2bac3f]" started-at="2026-11-24T22:16:47 EST" name="ConfigureAppium" finished-at="2026-11-24T22:16:53 EST" duration-ms="6335" status="PASS">
           <params>
             <param index="0">
               <value>
@@ -58,13 +67,13 @@
           <reporter-output>
           </reporter-output>
         </test-method> <!-- ConfigureAppium -->
-        <test-method signature="TermsAndConditionsTest()[pri:0, instance:testCases.TermsAndConditions@4b2bac3f]" started-at="2026-11-23T20:15:49 EST" name="TermsAndConditionsTest" finished-at="2026-11-23T20:16:03 EST" duration-ms="14863" status="PASS">
+        <test-method signature="TermsAndConditionsTest()[pri:0, instance:testCases.TermsAndConditions@4b2bac3f]" started-at="2026-11-24T22:16:53 EST" name="TermsAndConditionsTest" finished-at="2026-11-24T22:17:11 EST" duration-ms="17470" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- TermsAndConditionsTest -->
       </class> <!-- testCases.TermsAndConditions -->
       <class name="testCases.LaunchApp">
-        <test-method is-config="true" signature="ConfigureAppium(java.lang.String,java.lang.String)[pri:0, instance:testCases.LaunchApp@682b2fa]" started-at="2026-11-23T20:13:49 EST" name="ConfigureAppium" finished-at="2026-11-23T20:13:53 EST" duration-ms="3695" status="PASS">
+        <test-method is-config="true" signature="ConfigureAppium(java.lang.String,java.lang.String)[pri:0, instance:testCases.LaunchApp@682b2fa]" started-at="2026-11-24T22:14:35 EST" name="ConfigureAppium" finished-at="2026-11-24T22:14:41 EST" duration-ms="5471" status="PASS">
           <params>
             <param index="0">
               <value>
@@ -80,13 +89,13 @@
           <reporter-output>
           </reporter-output>
         </test-method> <!-- ConfigureAppium -->
-        <test-method signature="LaunchAppTest()[pri:0, instance:testCases.LaunchApp@682b2fa]" started-at="2026-11-23T20:13:53 EST" name="LaunchAppTest" finished-at="2026-11-23T20:13:56 EST" duration-ms="3693" status="PASS">
+        <test-method signature="LaunchAppTest()[pri:0, instance:testCases.LaunchApp@682b2fa]" started-at="2026-11-24T22:14:41 EST" name="LaunchAppTest" finished-at="2026-11-24T22:14:45 EST" duration-ms="3653" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- LaunchAppTest -->
       </class> <!-- testCases.LaunchApp -->
       <class name="testCases.AddToCart">
-        <test-method is-config="true" signature="ConfigureAppium(java.lang.String,java.lang.String)[pri:0, instance:testCases.AddToCart@79079097]" started-at="2026-11-23T20:15:19 EST" name="ConfigureAppium" finished-at="2026-11-23T20:15:23 EST" duration-ms="3732" status="PASS">
+        <test-method is-config="true" signature="ConfigureAppium(java.lang.String,java.lang.String)[pri:0, instance:testCases.AddToCart@79079097]" started-at="2026-11-24T22:16:14 EST" name="ConfigureAppium" finished-at="2026-11-24T22:16:22 EST" duration-ms="7851" status="PASS">
           <params>
             <param index="0">
               <value>
@@ -102,13 +111,13 @@
           <reporter-output>
           </reporter-output>
         </test-method> <!-- ConfigureAppium -->
-        <test-method signature="AddToCartTest()[pri:0, instance:testCases.AddToCart@79079097]" started-at="2026-11-23T20:15:23 EST" name="AddToCartTest" finished-at="2026-11-23T20:15:37 EST" duration-ms="13481" status="PASS">
+        <test-method signature="AddToCartTest()[pri:0, instance:testCases.AddToCart@79079097]" started-at="2026-11-24T22:16:22 EST" name="AddToCartTest" finished-at="2026-11-24T22:16:36 EST" duration-ms="13814" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- AddToCartTest -->
       </class> <!-- testCases.AddToCart -->
       <class name="testCases.ValidateToastMessage">
-        <test-method is-config="true" signature="ConfigureAppium(java.lang.String,java.lang.String)[pri:0, instance:testCases.ValidateToastMessage@4d1c00d0]" started-at="2026-11-23T20:15:37 EST" name="ConfigureAppium" finished-at="2026-11-23T20:15:40 EST" duration-ms="3685" status="PASS">
+        <test-method is-config="true" signature="ConfigureAppium(java.lang.String,java.lang.String)[pri:0, instance:testCases.ValidateToastMessage@4d1c00d0]" started-at="2026-11-24T22:16:36 EST" name="ConfigureAppium" finished-at="2026-11-24T22:16:42 EST" duration-ms="6365" status="PASS">
           <params>
             <param index="0">
               <value>
@@ -124,13 +133,13 @@
           <reporter-output>
           </reporter-output>
         </test-method> <!-- ConfigureAppium -->
-        <test-method signature="ValidateToastMessageTest()[pri:0, instance:testCases.ValidateToastMessage@4d1c00d0]" started-at="2026-11-23T20:15:40 EST" name="ValidateToastMessageTest" finished-at="2026-11-23T20:15:45 EST" duration-ms="4504" status="PASS">
+        <test-method signature="ValidateToastMessageTest()[pri:0, instance:testCases.ValidateToastMessage@4d1c00d0]" started-at="2026-11-24T22:16:42 EST" name="ValidateToastMessageTest" finished-at="2026-11-24T22:16:47 EST" duration-ms="4619" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- ValidateToastMessageTest -->
       </class> <!-- testCases.ValidateToastMessage -->
       <class name="testCases.LetsShop">
-        <test-method is-config="true" signature="ConfigureAppium(java.lang.String,java.lang.String)[pri:0, instance:testCases.LetsShop@3bf7ca37]" started-at="2026-11-23T20:15:10 EST" name="ConfigureAppium" finished-at="2026-11-23T20:15:13 EST" duration-ms="3764" status="PASS">
+        <test-method is-config="true" signature="ConfigureAppium(java.lang.String,java.lang.String)[pri:0, instance:testCases.LetsShop@3bf7ca37]" started-at="2026-11-24T22:16:01 EST" name="ConfigureAppium" finished-at="2026-11-24T22:16:08 EST" duration-ms="6434" status="PASS">
           <params>
             <param index="0">
               <value>
@@ -146,11 +155,176 @@
           <reporter-output>
           </reporter-output>
         </test-method> <!-- ConfigureAppium -->
-        <test-method signature="LetsShopTest()[pri:0, instance:testCases.LetsShop@3bf7ca37]" started-at="2026-11-23T20:15:13 EST" name="LetsShopTest" finished-at="2026-11-23T20:15:19 EST" duration-ms="6047" status="PASS">
+        <test-method signature="LetsShopTest()[pri:0, instance:testCases.LetsShop@3bf7ca37]" started-at="2026-11-24T22:16:08 EST" name="LetsShopTest" finished-at="2026-11-24T22:16:14 EST" duration-ms="6415" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- LetsShopTest -->
       </class> <!-- testCases.LetsShop -->
-    </test> <!-- Launch App Test -->
+    </test> <!-- Emulator 1 - Smoke and Regression -->
+    <test started-at="2026-11-24T22:14:35 EST" name="Emulator 2 - Smoke and Regression" finished-at="2026-11-24T22:17:16 EST" duration-ms="160422">
+      <class name="testCases.ShopSelectingUnitedStates">
+        <test-method is-config="true" signature="ConfigureAppium(java.lang.String,java.lang.String)[pri:0, instance:testCases.ShopSelectingUnitedStates@79d8407f]" started-at="2026-11-24T22:14:50 EST" name="ConfigureAppium" finished-at="2026-11-24T22:14:56 EST" duration-ms="6053" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[emulator-5558]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[8201]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- ConfigureAppium -->
+        <test-method signature="ShopSelectingUnitedStatesTest()[pri:0, instance:testCases.ShopSelectingUnitedStates@79d8407f]" started-at="2026-11-24T22:14:56 EST" name="ShopSelectingUnitedStatesTest" finished-at="2026-11-24T22:16:07 EST" duration-ms="70619" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- ShopSelectingUnitedStatesTest -->
+      </class> <!-- testCases.ShopSelectingUnitedStates -->
+      <class name="testCases.TermsAndConditions">
+        <test-method is-config="true" signature="ConfigureAppium(java.lang.String,java.lang.String)[pri:0, instance:testCases.TermsAndConditions@7530ad9c]" started-at="2026-11-24T22:16:53 EST" name="ConfigureAppium" finished-at="2026-11-24T22:16:59 EST" duration-ms="6203" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[emulator-5558]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[8201]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- ConfigureAppium -->
+        <test-method signature="TermsAndConditionsTest()[pri:0, instance:testCases.TermsAndConditions@7530ad9c]" started-at="2026-11-24T22:16:59 EST" name="TermsAndConditionsTest" finished-at="2026-11-24T22:17:16 EST" duration-ms="16186" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- TermsAndConditionsTest -->
+      </class> <!-- testCases.TermsAndConditions -->
+      <class name="testCases.LaunchApp">
+        <test-method is-config="true" signature="ConfigureAppium(java.lang.String,java.lang.String)[pri:0, instance:testCases.LaunchApp@3c3d9b6b]" started-at="2026-11-24T22:14:35 EST" name="ConfigureAppium" finished-at="2026-11-24T22:14:46 EST" duration-ms="11013" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[emulator-5558]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[8201]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- ConfigureAppium -->
+        <test-method signature="LaunchAppTest()[pri:0, instance:testCases.LaunchApp@3c3d9b6b]" started-at="2026-11-24T22:14:46 EST" name="LaunchAppTest" finished-at="2026-11-24T22:14:50 EST" duration-ms="3408" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- LaunchAppTest -->
+      </class> <!-- testCases.LaunchApp -->
+      <class name="testCases.AddToCart">
+        <test-method is-config="true" signature="ConfigureAppium(java.lang.String,java.lang.String)[pri:0, instance:testCases.AddToCart@1e66f1f5]" started-at="2026-11-24T22:16:20 EST" name="ConfigureAppium" finished-at="2026-11-24T22:16:29 EST" duration-ms="8938" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[emulator-5558]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[8201]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- ConfigureAppium -->
+        <test-method signature="AddToCartTest()[pri:0, instance:testCases.AddToCart@1e66f1f5]" started-at="2026-11-24T22:16:29 EST" name="AddToCartTest" finished-at="2026-11-24T22:16:42 EST" duration-ms="12991" status="FAIL">
+          <exception class="java.lang.RuntimeException">
+            <message>
+              <![CDATA[Add to Cart button not available for Jordan 6 Rings. Index: 2]]>
+            </message>
+            <full-stacktrace>
+              <![CDATA[java.lang.RuntimeException: Add to Cart button not available for Jordan 6 Rings. Index: 2
+at pageObjects.ProductPage.clickAddToCart(ProductPage.java:69)
+at testCases.AddToCart.AddToCartTest(AddToCart.java:25)
+at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:687)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
+at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:995)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
+at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+at org.testng.TestRunner.privateRun(TestRunner.java:741)
+at org.testng.TestRunner.run(TestRunner.java:616)
+at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+at org.testng.SuiteRunner$SuiteWorker.run(SuiteRunner.java:463)
+at org.testng.internal.thread.ThreadUtil.lambda$execute$0(ThreadUtil.java:64)
+at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:317)
+at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144)
+at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642)
+at java.base/java.lang.Thread.run(Thread.java:1583)
+]]>
+            </full-stacktrace>
+          </exception> <!-- java.lang.RuntimeException -->
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- AddToCartTest -->
+      </class> <!-- testCases.AddToCart -->
+      <class name="testCases.ValidateToastMessage">
+        <test-method is-config="true" signature="ConfigureAppium(java.lang.String,java.lang.String)[pri:0, instance:testCases.ValidateToastMessage@4e50c791]" started-at="2026-11-24T22:16:43 EST" name="ConfigureAppium" finished-at="2026-11-24T22:16:49 EST" duration-ms="6363" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[emulator-5558]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[8201]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- ConfigureAppium -->
+        <test-method signature="ValidateToastMessageTest()[pri:0, instance:testCases.ValidateToastMessage@4e50c791]" started-at="2026-11-24T22:16:49 EST" name="ValidateToastMessageTest" finished-at="2026-11-24T22:16:53 EST" duration-ms="4067" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- ValidateToastMessageTest -->
+      </class> <!-- testCases.ValidateToastMessage -->
+      <class name="testCases.LetsShop">
+        <test-method is-config="true" signature="ConfigureAppium(java.lang.String,java.lang.String)[pri:0, instance:testCases.LetsShop@5fbe4146]" started-at="2026-11-24T22:16:07 EST" name="ConfigureAppium" finished-at="2026-11-24T22:16:14 EST" duration-ms="7292" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[emulator-5558]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[8201]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- ConfigureAppium -->
+        <test-method signature="LetsShopTest()[pri:0, instance:testCases.LetsShop@5fbe4146]" started-at="2026-11-24T22:16:14 EST" name="LetsShopTest" finished-at="2026-11-24T22:16:20 EST" duration-ms="6295" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- LetsShopTest -->
+      </class> <!-- testCases.LetsShop -->
+    </test> <!-- Emulator 2 - Smoke and Regression -->
   </suite> <!-- EcommerceMobileHub -->
 </testng-results>

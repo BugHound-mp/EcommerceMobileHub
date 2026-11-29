@@ -25,7 +25,7 @@
       <span class="top-banner-title-font">Test results</span>
       <button id="button" class="button">Switch Retro Theme</button> <!-- button -->
       <br/>
-      <span class="top-banner-font-1">1 suite</span>
+      <span class="top-banner-font-1">1 suite, 1 failed test</span>
     </div> <!-- top-banner-root -->
     <div class="navigator-root">
       <div class="navigator-suite-header">
@@ -39,7 +39,7 @@
         <div class="rounded-window">
           <div class="suite-header light-rounded-window-top">
             <a href="#" panel-name="suite-EcommerceMobileHub" class="navigator-link">
-              <span class="suite-name border-passed">EcommerceMobileHub</span>
+              <span class="suite-name border-failed">EcommerceMobileHub</span>
             </a> <!-- navigator-link -->
           </div> <!-- suite-header light-rounded-window-top -->
           <div class="navigator-suite-content">
@@ -55,7 +55,7 @@
                 </li>
                 <li>
                   <a href="#" panel-name="testlist-EcommerceMobileHub" class="navigator-link ">
-                    <span class="test-stats">1 test</span>
+                    <span class="test-stats">2 tests</span>
                   </a> <!-- navigator-link  -->
                 </li>
                 <li>
@@ -92,7 +92,21 @@
               <div class="suite-section-content">
                 <ul>
                   <li>
-                    <span class="method-stats">6 methods,   6 passed</span>
+                    <span class="method-stats">12 methods, 1 failed,   11 passed</span>
+                  </li>
+                  <li>
+                    <span class="method-list-title failed">Failed methods</span>
+                    <span class="show-or-hide-methods failed">
+                      <a href="#" panel-name="suite-EcommerceMobileHub" class="hide-methods failed suite-EcommerceMobileHub"> (hide)</a> <!-- hide-methods failed suite-EcommerceMobileHub -->
+                      <a href="#" panel-name="suite-EcommerceMobileHub" class="show-methods failed suite-EcommerceMobileHub"> (show)</a> <!-- show-methods failed suite-EcommerceMobileHub -->
+                    </span>
+                    <div class="method-list-content failed suite-EcommerceMobileHub">
+                      <span>
+                        <img src="failed.png" width="3%"/>
+                        <a href="#" panel-name="suite-EcommerceMobileHub" title="testCases.AddToCart" class="method navigator-link" hash-for-method="AddToCartTest">AddToCartTest</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                    </div> <!-- method-list-content failed suite-EcommerceMobileHub -->
                   </li>
                   <li>
                     <span class="method-list-title passed">Passed methods</span>
@@ -113,6 +127,16 @@
                       <br/>
                       <span>
                         <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-EcommerceMobileHub" title="testCases.LaunchApp" class="method navigator-link" hash-for-method="LaunchAppTest">LaunchAppTest</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-EcommerceMobileHub" title="testCases.LetsShop" class="method navigator-link" hash-for-method="LetsShopTest">LetsShopTest</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
                         <a href="#" panel-name="suite-EcommerceMobileHub" title="testCases.LetsShop" class="method navigator-link" hash-for-method="LetsShopTest">LetsShopTest</a> <!-- method navigator-link -->
                       </span>
                       <br/>
@@ -123,7 +147,22 @@
                       <br/>
                       <span>
                         <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-EcommerceMobileHub" title="testCases.ShopSelectingUnitedStates" class="method navigator-link" hash-for-method="ShopSelectingUnitedStatesTest">ShopSelectingUnitedStatesTest</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
                         <a href="#" panel-name="suite-EcommerceMobileHub" title="testCases.TermsAndConditions" class="method navigator-link" hash-for-method="TermsAndConditionsTest">TermsAndConditionsTest</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-EcommerceMobileHub" title="testCases.TermsAndConditions" class="method navigator-link" hash-for-method="TermsAndConditionsTest">TermsAndConditionsTest</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-EcommerceMobileHub" title="testCases.ValidateToastMessage" class="method navigator-link" hash-for-method="ValidateToastMessageTest">ValidateToastMessageTest</a> <!-- method navigator-link -->
                       </span>
                       <br/>
                       <span>
@@ -143,12 +182,44 @@
     <div class="wrapper">
       <div class="main-panel-root">
         <div panel-name="suite-EcommerceMobileHub" class="panel EcommerceMobileHub">
+          <div class="suite-EcommerceMobileHub-class-failed">
+            <div class="main-panel-header rounded-window-top">
+              <img src="failed.png"/>
+              <span class="class-name">testCases.AddToCart</span>
+            </div> <!-- main-panel-header rounded-window-top -->
+            <div class="main-panel-content rounded-window-bottom">
+              <div class="method">
+                <div class="method-content">
+                  <a name="AddToCartTest">
+                  </a> <!-- AddToCartTest -->
+                  <span class="method-name">AddToCartTest</span>
+                  <div class="stack-trace">java.lang.RuntimeException: Add to Cart button not available for Jordan 6 Rings. Index: 2
+	at pageObjects.ProductPage.clickAddToCart(ProductPage.java:69)
+	at testCases.AddToCart.AddToCartTest(AddToCart.java:25)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:317)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642)
+	at java.base/java.lang.Thread.run(Thread.java:1583)
+... Removed 15 stack frames
+</div> <!-- stack-trace -->
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+            </div> <!-- main-panel-content rounded-window-bottom -->
+          </div> <!-- suite-EcommerceMobileHub-class-failed -->
           <div class="suite-EcommerceMobileHub-class-passed">
             <div class="main-panel-header rounded-window-top">
               <img src="passed.png"/>
               <span class="class-name">testCases.ValidateToastMessage</span>
             </div> <!-- main-panel-header rounded-window-top -->
             <div class="main-panel-content rounded-window-bottom">
+              <div class="method">
+                <div class="method-content">
+                  <a name="ValidateToastMessageTest">
+                  </a> <!-- ValidateToastMessageTest -->
+                  <span class="method-name">ValidateToastMessageTest</span>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
               <div class="method">
                 <div class="method-content">
                   <a name="ValidateToastMessageTest">
@@ -171,6 +242,13 @@
                   <span class="method-name">TermsAndConditionsTest</span>
                 </div> <!-- method-content -->
               </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="TermsAndConditionsTest">
+                  </a> <!-- TermsAndConditionsTest -->
+                  <span class="method-name">TermsAndConditionsTest</span>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
             </div> <!-- main-panel-content rounded-window-bottom -->
           </div> <!-- suite-EcommerceMobileHub-class-passed -->
           <div class="suite-EcommerceMobileHub-class-passed">
@@ -179,6 +257,13 @@
               <span class="class-name">testCases.LetsShop</span>
             </div> <!-- main-panel-header rounded-window-top -->
             <div class="main-panel-content rounded-window-bottom">
+              <div class="method">
+                <div class="method-content">
+                  <a name="LetsShopTest">
+                  </a> <!-- LetsShopTest -->
+                  <span class="method-name">LetsShopTest</span>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
               <div class="method">
                 <div class="method-content">
                   <a name="LetsShopTest">
@@ -201,6 +286,13 @@
                   <span class="method-name">ShopSelectingUnitedStatesTest</span>
                 </div> <!-- method-content -->
               </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="ShopSelectingUnitedStatesTest">
+                  </a> <!-- ShopSelectingUnitedStatesTest -->
+                  <span class="method-name">ShopSelectingUnitedStatesTest</span>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
             </div> <!-- main-panel-content rounded-window-bottom -->
           </div> <!-- suite-EcommerceMobileHub-class-passed -->
           <div class="suite-EcommerceMobileHub-class-passed">
@@ -209,6 +301,13 @@
               <span class="class-name">testCases.LaunchApp</span>
             </div> <!-- main-panel-header rounded-window-top -->
             <div class="main-panel-content rounded-window-bottom">
+              <div class="method">
+                <div class="method-content">
+                  <a name="LaunchAppTest">
+                  </a> <!-- LaunchAppTest -->
+                  <span class="method-name">LaunchAppTest</span>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
               <div class="method">
                 <div class="method-content">
                   <a name="LaunchAppTest">
@@ -242,12 +341,12 @@
             <pre>
 &lt;?xml version=&quot;1.0&quot; encoding=&quot;UTF-8&quot;?&gt;
 &lt;!DOCTYPE suite SYSTEM &quot;https://testng.org/testng-1.0.dtd&quot;&gt;
-&lt;suite name=&quot;EcommerceMobileHub&quot; guice-stage=&quot;DEVELOPMENT&quot;&gt;
+&lt;suite thread-count=&quot;2&quot; parallel=&quot;tests&quot; name=&quot;EcommerceMobileHub&quot; guice-stage=&quot;DEVELOPMENT&quot;&gt;
   &lt;listeners&gt;
     &lt;listener class-name=&quot;utilities.ExtentReportListener&quot;/&gt;
   &lt;/listeners&gt;
-  &lt;test thread-count=&quot;5&quot; name=&quot;Launch App Test&quot;&gt;
-    &lt;parameter name=&quot;deviceName&quot; value=&quot;emulator-5554&quot;/&gt;
+  &lt;test thread-count=&quot;2&quot; parallel=&quot;tests&quot; name=&quot;Emulator 1 - Smoke and Regression&quot;&gt;
+    &lt;parameter name=&quot;udid&quot; value=&quot;emulator-5554&quot;/&gt;
     &lt;parameter name=&quot;systemPort&quot; value=&quot;8200&quot;/&gt;
     &lt;groups&gt;
       &lt;run&gt;
@@ -263,7 +362,25 @@
       &lt;class name=&quot;testCases.ValidateToastMessage&quot;/&gt;
       &lt;class name=&quot;testCases.TermsAndConditions&quot;/&gt;
     &lt;/classes&gt;
-  &lt;/test&gt; &lt;!-- Launch App Test --&gt;
+  &lt;/test&gt; &lt;!-- Emulator 1 - Smoke and Regression --&gt;
+  &lt;test thread-count=&quot;2&quot; parallel=&quot;tests&quot; name=&quot;Emulator 2 - Smoke and Regression&quot;&gt;
+    &lt;parameter name=&quot;udid&quot; value=&quot;emulator-5558&quot;/&gt;
+    &lt;parameter name=&quot;systemPort&quot; value=&quot;8201&quot;/&gt;
+    &lt;groups&gt;
+      &lt;run&gt;
+        &lt;include name=&quot;smoke&quot;/&gt;
+        &lt;include name=&quot;regression&quot;/&gt;
+      &lt;/run&gt;
+    &lt;/groups&gt;
+    &lt;classes&gt;
+      &lt;class name=&quot;testCases.LaunchApp&quot;/&gt;
+      &lt;class name=&quot;testCases.ShopSelectingUnitedStates&quot;/&gt;
+      &lt;class name=&quot;testCases.LetsShop&quot;/&gt;
+      &lt;class name=&quot;testCases.AddToCart&quot;/&gt;
+      &lt;class name=&quot;testCases.ValidateToastMessage&quot;/&gt;
+      &lt;class name=&quot;testCases.TermsAndConditions&quot;/&gt;
+    &lt;/classes&gt;
+  &lt;/test&gt; &lt;!-- Emulator 2 - Smoke and Regression --&gt;
 &lt;/suite&gt; &lt;!-- EcommerceMobileHub --&gt;
             </pre>
           </div> <!-- main-panel-content rounded-window-bottom -->
@@ -275,7 +392,10 @@
           <div class="main-panel-content rounded-window-bottom">
             <ul>
               <li>
-                <span class="test-name">Launch App Test (6 classes)</span>
+                <span class="test-name">Emulator 1 - Smoke and Regression (6 classes)</span>
+              </li>
+              <li>
+                <span class="test-name">Emulator 2 - Smoke and Regression (6 classes)</span>
               </li>
             </ul>
           </div> <!-- main-panel-content rounded-window-bottom -->
@@ -345,36 +465,60 @@ data.addColumn('number', 'Number');
 data.addColumn('string', 'Method');
 data.addColumn('string', 'Class');
 data.addColumn('number', 'Time (ms)');
-data.addRows(6);
+data.addRows(12);
 data.setCell(0, 0, 0)
 data.setCell(0, 1, 'ShopSelectingUnitedStatesTest')
 data.setCell(0, 2, 'testCases.ShopSelectingUnitedStates')
-data.setCell(0, 3, 69429);
+data.setCell(0, 3, 70997);
 data.setCell(1, 0, 1)
-data.setCell(1, 1, 'TermsAndConditionsTest')
-data.setCell(1, 2, 'testCases.TermsAndConditions')
-data.setCell(1, 3, 14863);
+data.setCell(1, 1, 'ShopSelectingUnitedStatesTest')
+data.setCell(1, 2, 'testCases.ShopSelectingUnitedStates')
+data.setCell(1, 3, 70619);
 data.setCell(2, 0, 2)
-data.setCell(2, 1, 'AddToCartTest')
-data.setCell(2, 2, 'testCases.AddToCart')
-data.setCell(2, 3, 13481);
+data.setCell(2, 1, 'TermsAndConditionsTest')
+data.setCell(2, 2, 'testCases.TermsAndConditions')
+data.setCell(2, 3, 17470);
 data.setCell(3, 0, 3)
-data.setCell(3, 1, 'LetsShopTest')
-data.setCell(3, 2, 'testCases.LetsShop')
-data.setCell(3, 3, 6047);
+data.setCell(3, 1, 'TermsAndConditionsTest')
+data.setCell(3, 2, 'testCases.TermsAndConditions')
+data.setCell(3, 3, 16186);
 data.setCell(4, 0, 4)
-data.setCell(4, 1, 'ValidateToastMessageTest')
-data.setCell(4, 2, 'testCases.ValidateToastMessage')
-data.setCell(4, 3, 4504);
+data.setCell(4, 1, 'AddToCartTest')
+data.setCell(4, 2, 'testCases.AddToCart')
+data.setCell(4, 3, 13814);
 data.setCell(5, 0, 5)
-data.setCell(5, 1, 'LaunchAppTest')
-data.setCell(5, 2, 'testCases.LaunchApp')
-data.setCell(5, 3, 3693);
+data.setCell(5, 1, 'AddToCartTest')
+data.setCell(5, 2, 'testCases.AddToCart')
+data.setCell(5, 3, 12991);
+data.setCell(6, 0, 6)
+data.setCell(6, 1, 'LetsShopTest')
+data.setCell(6, 2, 'testCases.LetsShop')
+data.setCell(6, 3, 6415);
+data.setCell(7, 0, 7)
+data.setCell(7, 1, 'LetsShopTest')
+data.setCell(7, 2, 'testCases.LetsShop')
+data.setCell(7, 3, 6295);
+data.setCell(8, 0, 8)
+data.setCell(8, 1, 'ValidateToastMessageTest')
+data.setCell(8, 2, 'testCases.ValidateToastMessage')
+data.setCell(8, 3, 4619);
+data.setCell(9, 0, 9)
+data.setCell(9, 1, 'ValidateToastMessageTest')
+data.setCell(9, 2, 'testCases.ValidateToastMessage')
+data.setCell(9, 3, 4067);
+data.setCell(10, 0, 10)
+data.setCell(10, 1, 'LaunchAppTest')
+data.setCell(10, 2, 'testCases.LaunchApp')
+data.setCell(10, 3, 3653);
+data.setCell(11, 0, 11)
+data.setCell(11, 1, 'LaunchAppTest')
+data.setCell(11, 2, 'testCases.LaunchApp')
+data.setCell(11, 3, 3408);
 window.suiteTableData['EcommerceMobileHub']= { tableData: data, tableDiv: 'times-div-EcommerceMobileHub'}
 return data;
 }
               </script>
-              <span class="suite-total-time">Total running time: 1 minutes</span>
+              <span class="suite-total-time">Total running time: 2 minutes</span>
               <div id="times-div-EcommerceMobileHub">
               </div> <!-- times-div-EcommerceMobileHub -->
             </div> <!-- times-div -->
@@ -402,67 +546,129 @@ return data;
             <div class="chronological-class">
               <div class="chronological-class-name">testCases.LaunchApp</div> <!-- chronological-class-name -->
               <div class="configuration-class before">
-                <span class="method-name">ConfigureAppium(emulator-5554, 8200)</span>
+                <span class="method-name">ConfigureAppium(emulator-5558, 8201)</span>
                 <span class="method-start">0 ms</span>
+              </div> <!-- configuration-class before -->
+              <div class="configuration-class before">
+                <span class="method-name">ConfigureAppium(emulator-5554, 8200)</span>
+                <span class="method-start">1 ms</span>
               </div> <!-- configuration-class before -->
               <div class="test-method">
                 <span class="method-name">LaunchAppTest</span>
-                <span class="method-start">3710 ms</span>
+                <span class="method-start">5482 ms</span>
               </div> <!-- test-method -->
             </div> <!-- chronological-class -->
             <div class="chronological-class">
               <div class="chronological-class-name">testCases.ShopSelectingUnitedStates</div> <!-- chronological-class-name -->
               <div class="configuration-class before">
                 <span class="method-name">ConfigureAppium(emulator-5554, 8200)</span>
-                <span class="method-start">7411 ms</span>
+                <span class="method-start">9143 ms</span>
+              </div> <!-- configuration-class before -->
+            </div> <!-- chronological-class -->
+            <div class="chronological-class">
+              <div class="chronological-class-name">testCases.LaunchApp</div> <!-- chronological-class-name -->
+              <div class="test-method">
+                <span class="method-name">LaunchAppTest</span>
+                <span class="method-start">11013 ms</span>
+              </div> <!-- test-method -->
+            </div> <!-- chronological-class -->
+            <div class="chronological-class">
+              <div class="chronological-class-name">testCases.ShopSelectingUnitedStates</div> <!-- chronological-class-name -->
+              <div class="configuration-class before">
+                <span class="method-name">ConfigureAppium(emulator-5558, 8201)</span>
+                <span class="method-start">14424 ms</span>
               </div> <!-- configuration-class before -->
               <div class="test-method">
                 <span class="method-name">ShopSelectingUnitedStatesTest</span>
-                <span class="method-start">11036 ms</span>
+                <span class="method-start">15033 ms</span>
+              </div> <!-- test-method -->
+              <div class="test-method">
+                <span class="method-name">ShopSelectingUnitedStatesTest</span>
+                <span class="method-start">20477 ms</span>
               </div> <!-- test-method -->
             </div> <!-- chronological-class -->
             <div class="chronological-class">
               <div class="chronological-class-name">testCases.LetsShop</div> <!-- chronological-class-name -->
               <div class="configuration-class before">
                 <span class="method-name">ConfigureAppium(emulator-5554, 8200)</span>
-                <span class="method-start">80469 ms</span>
+                <span class="method-start">86032 ms</span>
+              </div> <!-- configuration-class before -->
+              <div class="configuration-class before">
+                <span class="method-name">ConfigureAppium(emulator-5558, 8201)</span>
+                <span class="method-start">91098 ms</span>
               </div> <!-- configuration-class before -->
               <div class="test-method">
                 <span class="method-name">LetsShopTest</span>
-                <span class="method-start">84234 ms</span>
+                <span class="method-start">92467 ms</span>
+              </div> <!-- test-method -->
+              <div class="test-method">
+                <span class="method-name">LetsShopTest</span>
+                <span class="method-start">98393 ms</span>
               </div> <!-- test-method -->
             </div> <!-- chronological-class -->
             <div class="chronological-class">
               <div class="chronological-class-name">testCases.AddToCart</div> <!-- chronological-class-name -->
               <div class="configuration-class before">
                 <span class="method-name">ConfigureAppium(emulator-5554, 8200)</span>
-                <span class="method-start">90285 ms</span>
+                <span class="method-start">98884 ms</span>
+              </div> <!-- configuration-class before -->
+              <div class="configuration-class before">
+                <span class="method-name">ConfigureAppium(emulator-5558, 8201)</span>
+                <span class="method-start">104692 ms</span>
               </div> <!-- configuration-class before -->
               <div class="test-method">
                 <span class="method-name">AddToCartTest</span>
-                <span class="method-start">94018 ms</span>
+                <span class="method-start">106735 ms</span>
+              </div> <!-- test-method -->
+              <div class="test-method">
+                <img src="failed.png">
+                </img>
+                <span class="method-name">AddToCartTest</span>
+                <span class="method-start">113632 ms</span>
               </div> <!-- test-method -->
             </div> <!-- chronological-class -->
             <div class="chronological-class">
               <div class="chronological-class-name">testCases.ValidateToastMessage</div> <!-- chronological-class-name -->
               <div class="configuration-class before">
                 <span class="method-name">ConfigureAppium(emulator-5554, 8200)</span>
-                <span class="method-start">107501 ms</span>
+                <span class="method-start">120550 ms</span>
               </div> <!-- configuration-class before -->
               <div class="test-method">
                 <span class="method-name">ValidateToastMessageTest</span>
-                <span class="method-start">111187 ms</span>
+                <span class="method-start">126916 ms</span>
               </div> <!-- test-method -->
+              <div class="configuration-class before">
+                <span class="method-name">ConfigureAppium(emulator-5558, 8201)</span>
+                <span class="method-start">127334 ms</span>
+              </div> <!-- configuration-class before -->
             </div> <!-- chronological-class -->
             <div class="chronological-class">
               <div class="chronological-class-name">testCases.TermsAndConditions</div> <!-- chronological-class-name -->
               <div class="configuration-class before">
                 <span class="method-name">ConfigureAppium(emulator-5554, 8200)</span>
-                <span class="method-start">115693 ms</span>
+                <span class="method-start">131537 ms</span>
+              </div> <!-- configuration-class before -->
+            </div> <!-- chronological-class -->
+            <div class="chronological-class">
+              <div class="chronological-class-name">testCases.ValidateToastMessage</div> <!-- chronological-class-name -->
+              <div class="test-method">
+                <span class="method-name">ValidateToastMessageTest</span>
+                <span class="method-start">133697 ms</span>
+              </div> <!-- test-method -->
+            </div> <!-- chronological-class -->
+            <div class="chronological-class">
+              <div class="chronological-class-name">testCases.TermsAndConditions</div> <!-- chronological-class-name -->
+              <div class="configuration-class before">
+                <span class="method-name">ConfigureAppium(emulator-5558, 8201)</span>
+                <span class="method-start">137770 ms</span>
               </div> <!-- configuration-class before -->
               <div class="test-method">
                 <span class="method-name">TermsAndConditionsTest</span>
-                <span class="method-start">119447 ms</span>
+                <span class="method-start">137873 ms</span>
+              </div> <!-- test-method -->
+              <div class="test-method">
+                <span class="method-name">TermsAndConditionsTest</span>
+                <span class="method-start">143978 ms</span>
               </div> <!-- test-method -->
           </div> <!-- main-panel-content rounded-window-bottom -->
         </div> <!-- panel -->
